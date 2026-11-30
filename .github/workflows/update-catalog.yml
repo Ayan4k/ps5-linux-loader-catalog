@@ -1,8 +1,6 @@
 name: Update catalog
 
 on:
-  schedule:
-    - cron: "0 6 * * *"
   workflow_dispatch:
 
 permissions:
@@ -20,7 +18,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          SRC="soniciso1/ps5-linux-loader"
+          SRC="rmuxwashere/ps5-linux-loader"
           REL=$(gh api "repos/$SRC/releases/latest")
           TAG=$(jq -r .tag_name <<<"$REL")
           DATE=$(jq -r '.published_at[:10]' <<<"$REL")

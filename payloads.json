@@ -4,16 +4,16 @@
     {
       "id": "ps5-linux-loader",
       "name": "PS5 Linux Loader",
-      "filename": "ps5-linux-loader-all10-13-20261103-pro.elf",
-      "url": "https://github.com/soniciso1/ps5-linux-loader/releases/download/v2026.11.03-all10-13-pro/ps5-linux-loader-all10-13-20261103-pro.elf",
-      "description": "Boots Linux on PS5 Phat, Slim and Pro, firmware 10.xx-13.60 in one ELF (PS5 Pro GPU firmware offsets included). Enable Rest Mode USB power and disable etaHEN/kstuff first.",
-      "version": "v2026.11.03-all10-13-pro",
-      "last_update": "2026-11-03",
+      "filename": "ps5-linux-loader-v35.elf",
+      "url": "https://github.com/rmuxwashere/ps5-linux-loader/releases/download/v3.5/ps5-linux-loader-v35.elf",
+      "description": "Boots Linux on PS5 Phat, Slim and Pro, firmware 3.00-13.60 in one ELF (fork of ps5-linux by rmuxwashere).",
+      "version": "v3.5",
+      "last_update": "2026-10-26",
       "category": "Linux",
-      "checksum": "03a8f761e1ef8a4702be0818b55b9dc37361e3c4d515bc52fd59e19c2b130d49",
-      "author": "soniciso1",
-      "details_url": "https://raw.githubusercontent.com/soniciso1/ps5-linux-loader/HEAD/README.md",
-      "source": "https://github.com/soniciso1/ps5-linux-loader/releases"
+      "checksum": "ef83da80f24a63c657e9c790cb5bbec7a64e5d37ad8e000751f636d1a6fe0e87",
+      "author": "rmuxwashere",
+      "details_url": "https://raw.githubusercontent.com/rmuxwashere/ps5-linux-loader/HEAD/README.md",
+      "source": "https://github.com/rmuxwashere/ps5-linux-loader/releases"
     }
   ]
 }
